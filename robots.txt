@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eebrahimmohamed-tech.github.io/ebrahim-elbaz/sitemap.xml
